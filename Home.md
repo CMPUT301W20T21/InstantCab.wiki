@@ -1,1 +1,1 @@
-Welcome to the Cmput 301 InstantCab wiki!
+# Welcome to the CMPUT 301 InstantCab wiki!
