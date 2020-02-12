@@ -1,3 +1,12 @@
+# Done For Part 3
+|_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
+|-------------|---------|-----------|-------------|-----------|----------|
+|01.01.01     |rider requests a ride between two locations|?|?|NA|No|
+|01.02.01|rider opens and views their current request|?|?|NA|No|
+|01.03.01|rider is notified if request is accepted|?|?|NA|No|
+|01.04.01|rider is able to cancel a request|?|?|NA|No|
+
+!!!NOT YET FINISHED!!!
 # Requests
 * US 01.01.01: As a rider, I want to request rides between two locations.
 * US 01.02.01: As a rider, I want to see current request I have open
