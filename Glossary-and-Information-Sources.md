@@ -1,4 +1,10 @@
-# Competitive app on Request Rides
+## Info
+This page will provide you with terminology in the application domain that you might need to understand our project, and also links to relevant or competitive products. 
+
+## Terminology
+InstantCab: 
+
+## Competitive app on Request Rides
 
 1. [Uber](https://apps.apple.com/us/app/uber/id368677368)  
 Pros: Great number of drivers; instant reply; See available travel options nearby  
@@ -26,4 +32,15 @@ Cons: Unsatisfactory, increasing price
 
 7. [Easy Taxi](https://apps.apple.com/us/app/easy-taxi-a-cabify-app/id567264775#see-all/reviews)
 Pros: Good customer service; easy and safe   
-Cons: Small company; insufficienct vehicles  
+Cons: Small company; insufficient vehicles  
+
+## Licence
+
+Copyright (c) 2020 CMPUT301W20T21
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
