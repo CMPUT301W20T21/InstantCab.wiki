@@ -20,15 +20,15 @@
 |-------------|---------|-----------|-------------|-----------|----------|
 |01.03.01|rider is notified if request is accepted|High|2/2|NA|No|
 |01.05.01|rider can phone/email the requested driver|Low|5/6|NA|No|
-|01.07.01|rider confirms request completion and pays driver|?|1/2|NA|No|
-|03.03.01|retrieve and show contact info from username|?|3/3|NA|No|
-|05.03.01|rider notified when request is accepted|?|2/3|NA|No|
-|06.01.01|driver can view accepted requests offline|?|4/3|NA|No|
-|06.02.01|rider can view current requests offline|?|4/3|NA|No|
-|07.01.01|rider can specify start and go on geo map|?|6/7|NA|No|
-|07.02.01|driver can view start and go on geo map|?|6/7|NA|No|
-|08.01.01|rider can generate QR-Bucks for driver|?|3/4|NA|No|
-|08.02.01|driver can scan QR-Bucks for payment|?|2/3|NA|No|
+|01.07.01|rider confirms request completion and pays driver|High|1/2|NA|No|
+|03.03.01|retrieve and show contact info from username|Low|3/3|NA|No|
+|05.03.01|rider notified when request is accepted|Med|2/3|NA|No|
+|06.01.01|driver can view accepted requests offline|Low|4/3|NA|No|
+|06.02.01|rider can view current requests offline|Low|4/3|NA|No|
+|07.01.01|rider can specify start and go on geo map|Med|6/7|NA|No|
+|07.02.01|driver can view start and go on geo map|Med|6/7|NA|No|
+|08.01.01|rider can generate QR-Bucks for driver|High|3/4|NA|No|
+|08.02.01|driver can scan QR-Bucks for payment|High|2/3|NA|No|
 
 # Requests
 * US 01.01.01: As a rider, I want to request rides between two locations. (part 3)
