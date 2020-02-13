@@ -1,1 +1,25 @@
 # Welcome to the CMPUT 301 InstantCab wiki!
+
+## Team Members
+<table>
+   <tr>
+       <td><img src="https://avatars0.githubusercontent.com/u/46666790?s=460&v=4" width="200"></td>
+       <td><img src="https://avatars3.githubusercontent.com/u/42879014?s=400&v=4" width="200"></td>
+       <td><img src="https://avatars2.githubusercontent.com/u/46389083?s=400&v=4" width="200"></td>
+       <td><img src="https://avatars3.githubusercontent.com/u/43076353?s=400&v=4" width="200"></td>
+       <td><img src="https://avatars1.githubusercontent.com/u/32112948?s=400&v=4" width="200"></td>
+   </tr>
+   <tr>
+         <td>Kayden Bojakli</td>
+         <td>Li Shang</td>
+         <td>Lijiangnan Tian</td>
+         <td>Peiyuan Chen</td>
+         <td>Haochen Gou</td>
+    </tr>
+    <tr>
+</table>
+
+## Project Part 2 Deliverables
+* [Product Backlog](https://github.com/CMPUT301W20T21/InstantCab/wiki/Product-Backlog)
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T21/InstantCab/wiki/Glossary-and-Information-Sources)
+* [Work Distribution](https://github.com/CMPUT301W20T21/InstantCab/wiki/Meeting-1)
