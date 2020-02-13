@@ -8,7 +8,15 @@
 |01.06.01|estimate a fair fare for the ride|?|?|NA|No|
 |01.08.01|rider can cancel a ride before driver arrival|?|?|NA|No|
 |01.10.01|rider can view drivers ratings and profile|?|?|NA|No|
-|01.11.01|
+|01.11.01|rider can rate the service thumbs up/down|?|?|NA|No|
+|02.01.01|rider/driver may view request status|?|?|NA|No|
+|03.01.01|user has a unique profile with contact info|?|?|NA|No|
+|03.02.01|user can edit contact info in their profile|?|?|NA|No|
+|04.01.01|driver can browse/search for open requests by location|?|?|NA|No|
+|05.01.01|driver can accept a request and accept payment|?|?|NA|No|
+|05.02.01|driver can view active request|?|?|NA|No|
+# Done for Part 4
+
 
 !!!NOT YET FINISHED!!!
 # Requests
@@ -27,7 +35,7 @@
 # User Profile
 * US 03.01.01: As a user, I want a profile with a unique username and my contact information. (part 3)
 * US 03.02.01: As a user, I want to edit the contact information in my profile. (part 3)
-* US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. (part 3)
+* US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. (part 4)
 # Searching
 * US 04.01.01: As a driver, I want to browse and search for open requests by geo-location. (part 3)
 ## Accepting
