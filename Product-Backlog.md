@@ -1,34 +1,34 @@
 # Done For Part 3
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
 |-------------|---------|-----------|-------------|-----------|----------|
-|01.01.01|rider requests a ride between two locations|High|3/3/5/4/5|NA|No|
-|01.02.01|rider opens and views their current request|Med|2/3/2/2/2|NA|No|
-|01.04.01|rider is able to cancel a request|Med|1/2/5/2/2|NA|No|
-|01.06.01|estimate a fair fare for the ride|Med|4/3/4/7/5|NA|No|
-|01.08.01|rider can cancel a ride before driver arrival|Low|1/1/2/3/2|NA|No|
-|01.10.01|rider can view drivers ratings and profile|Low|2/2/2/3/2|NA|No|
-|01.11.01|rider can rate the service thumbs up/down|Low|2/1/1/2/1|NA|No|
-|02.01.01|rider/driver may view request status|Low|1/1/2/3/2|NA|No|
-|03.01.01|user has a unique profile with contact info|Med|4/3/3/3/2|NA|No|
-|03.02.01|user can edit contact info in their profile|Low|6/5/3/4/3|NA|No|
-|04.01.01|driver can browse/search for open requests by location|High|9/9/10/10/9|NA|No|
-|05.01.01|driver can accept a request and accept payment|High|6/7/7/7/6|NA|No|
-|05.02.01|driver can view active request|Med|3/3/4/5/6|NA|No|
+|01.01.01|rider requests a ride between two locations|High|4|NA|No|
+|01.02.01|rider opens and views their current request|Med|2|NA|No|
+|01.04.01|rider is able to cancel a request|Med|2|NA|No|
+|01.06.01|estimate a fair fare for the ride|Med|5|NA|No|
+|01.08.01|rider can cancel a ride before driver arrival|Low|2|NA|No|
+|01.10.01|rider can view drivers ratings and profile|Low|2|NA|No|
+|01.11.01|rider can rate the service thumbs up/down|Low|1|NA|No|
+|02.01.01|rider/driver may view request status|Low|2|NA|No|
+|03.01.01|user has a unique profile with contact info|Med|3|NA|No|
+|03.02.01|user can edit contact info in their profile|Low|4|NA|No|
+|04.01.01|driver can browse/search for open requests by location|High|9|NA|No|
+|05.01.01|driver can accept a request and accept payment|High|7|NA|No|
+|05.02.01|driver can view active request|Med|4|NA|No|
 
 # Done for Part 4
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
 |-------------|---------|-----------|-------------|-----------|----------|
-|01.03.01|rider is notified if request is accepted|High|2/2/4/4/3|NA|No|
-|01.05.01|rider can phone/email the requested driver|Low|5/6/7/7/5|NA|No|
-|01.07.01|rider confirms request completion and pays driver|High|1/2/3/2/3|NA|No|
-|03.03.01|retrieve and show contact info from username|Low|3/3/3/3/3|NA|No|
-|05.03.01|rider notified when request is accepted|Med|2/3/3/2/3|NA|No|
-|06.01.01|driver can view accepted requests offline|Low|4/3/3/7/6|NA|No|
-|06.02.01|rider can view current requests offline|Low|4/3/3/7/6|NA|No|
-|07.01.01|rider can specify start and go on geo map|Med|6/7/6/10/8|NA|No|
-|07.02.01|driver can view start and go on geo map|Med|6/7/6/8/7|NA|No|
-|08.01.01|rider can generate QR-Bucks for driver|High|3/4/4/4/5|NA|No|
-|08.02.01|driver can scan QR-Bucks for payment|High|2/3/4/4/6|NA|No|
+|01.03.01|rider is notified if request is accepted|High|3|NA|No|
+|01.05.01|rider can phone/email the requested driver|Low|6|NA|No|
+|01.07.01|rider confirms request completion and pays driver|High|2|NA|No|
+|03.03.01|retrieve and show contact info from username|Low|3|NA|No|
+|05.03.01|rider notified when request is accepted|Med|3|NA|No|
+|06.01.01|driver can view accepted requests offline|Low|5|NA|No|
+|06.02.01|rider can view current requests offline|Low|5|NA|No|
+|07.01.01|rider can specify start and go on geo map|Med|7|NA|No|
+|07.02.01|driver can view start and go on geo map|Med|7|NA|No|
+|08.01.01|rider can generate QR-Bucks for driver|High|4|NA|No|
+|08.02.01|driver can scan QR-Bucks for payment|High|4|NA|No|
 
 # Requests
 * US 01.01.01: As a rider, I want to request rides between two locations. So that I can notify where to be picked up and dropped off.
