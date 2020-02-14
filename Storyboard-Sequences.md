@@ -1,2 +1,2 @@
 # Part 2
-![storyboard_sequence](https://user-images.githubusercontent.com/42879014/74566841-a5179780-4f31-11ea-8bf2-e7d9eda5d6f2.png)
+![storyborad_sequence](https://user-images.githubusercontent.com/42879014/74567070-30912880-4f32-11ea-85b2-d8963be2401a.png)
