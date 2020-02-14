@@ -1,7 +1,9 @@
 ## Info
+
 This page will provide you with terminology in the application domain that you might need to understand our project, and also links to relevant or competitive products. 
 
 ## Terminology
+
 * InstantCab: A mobile application that assists in connecting the riders and the users. 
 * Driver: Any person that use the app to respond to users to offer transportation service, such as a taxi driver.
 * Rider: Any person that use the app to contact a rider in order to go somewhere, i.e., a passenger. 
@@ -58,6 +60,19 @@ Cons: Unsatisfactory, increasing price
 7. [Easy Taxi](https://apps.apple.com/us/app/easy-taxi-a-cabify-app/id567264775#see-all/reviews)\
 Pros: Good customer service; easy and safe   
 Cons: Small company; insufficient vehicles  
+
+## References  
+Some words definitions are taken from:  
+
+[Dictionary.com](https://www.dictionary.com)  
+
+[Cambridge Dictionary](https://dictionary.cambridge.org)  
+
+All feedbacks of mobile apps are summarized from:  
+
+[App Store](https://www.apple.com/ios/app-store/)  
+
+[Google Play Store](https://play.google.com/store)  
 
 ## Licence
 
