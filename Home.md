@@ -24,3 +24,5 @@
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T21/InstantCab/wiki/Glossary-and-Information-Sources)
 * [Work Distribution](https://github.com/CMPUT301W20T21/InstantCab/wiki/Meeting-1)
 * [Object Oriented Analysis](https://github.com/CMPUT301W20T21/InstantCab/wiki/Object-Oriented-Analysis)
+* [User Interface Mockups](https://github.com/CMPUT301W20T21/InstantCab/wiki/User-Interface-Mockups)
+* [Storyboard Sequences](https://github.com/CMPUT301W20T21/InstantCab/wiki/Storyboard-Sequences)
