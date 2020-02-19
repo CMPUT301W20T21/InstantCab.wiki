@@ -9,3 +9,5 @@ US 01.02.01: Create an Activity to view rider's requests and its relevant inform
 US 01.10.01: Create an Activity to view the driver's/rider's profile Claimed by hgou.
 
 US 04.01.01: Create an Activity where the driver can search for an open request Claimed by peiyuan1.
+
+peiyuan1 also decided to create the initial App and connect the database to it.
