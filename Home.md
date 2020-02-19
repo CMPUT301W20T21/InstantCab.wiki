@@ -28,10 +28,10 @@
 * [Storyboard Sequences](https://github.com/CMPUT301W20T21/InstantCab/wiki/Storyboard-Sequences)
 
 ## Project Part 3 Deliverables
-* Product Backlog
+* [Product Backlog](https://github.com/CMPUT301W20T21/InstantCab/wiki/Product-Backlog)
 * Sprint Planning and Reviews
-* Work Distribution
-* User Interface Mockups
-* Storyboard Sequences
-* Object-Oriented Analysis
-* Code Base
+* [Work Distribution](https://github.com/CMPUT301W20T21/InstantCab/wiki/Meeting-2)
+* [User Interface Mockups](https://github.com/CMPUT301W20T21/InstantCab/wiki/User-Interface-Mockups)
+* [Storyboard Sequences](https://github.com/CMPUT301W20T21/InstantCab/wiki/Storyboard-Sequences)
+* [Object-Oriented Analysis](https://github.com/CMPUT301W20T21/InstantCab/wiki/Object-Oriented-Analysis)
+* [Code Base](https://github.com/CMPUT301W20T21/InstantCab)
