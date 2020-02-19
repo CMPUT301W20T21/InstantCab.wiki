@@ -28,10 +28,10 @@
 * [Storyboard Sequences](https://github.com/CMPUT301W20T21/InstantCab/wiki/Storyboard-Sequences)
 
 ## Project Part 3 Deliverables
-Product Backlog
-Sprint Planning and Reviews
-Work Distribution
-User Interface Mockups
-Storyboard Sequences
-Object-Oriented Analysis
-Code Base
+* Product Backlog
+* Sprint Planning and Reviews
+* Work Distribution
+* User Interface Mockups
+* Storyboard Sequences
+* Object-Oriented Analysis
+* Code Base
