@@ -1,4 +1,4 @@
-##Discussion of Part 3 distribution of tasks
+# Discussion of Part 3 distribution of tasks
 
 US 03.01.01: Create user profile and in turn create a simple user login/sign up page Claimed by kbojakli.
 
