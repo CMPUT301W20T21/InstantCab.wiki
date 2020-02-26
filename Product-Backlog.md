@@ -1,17 +1,17 @@
 # Done For Part 3
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
 |-------------|---------|-----------|-------------|-----------|----------|
-|01.01.01|rider requests a ride between two locations|High|4|NA|No|
-|01.02.01|rider opens and views their current request|Med|2|NA|No|
+|01.01.01|rider requests a ride between two locations|High|4| lshang|No|
+|01.02.01|rider opens and views their current request|Med|2|lijiangn|No|
 |01.04.01|rider is able to cancel a request|Med|2|NA|No|
 |01.06.01|estimate a fair fare for the ride|Med|5|NA|No|
 |01.08.01|rider can cancel a ride before driver arrival|Low|2|NA|No|
-|01.10.01|rider can view drivers ratings and profile|Low|2|NA|No|
+|01.10.01|rider can view drivers ratings and profile|Low|2|hgou|No|
 |01.11.01|rider can rate the service thumbs up/down|Low|1|NA|No|
 |02.01.01|rider/driver may view request status|Low|2|NA|No|
-|03.01.01|user has a unique profile with contact info|Med|3|NA|No|
+|03.01.01|user has a unique profile with contact info|Med|3|kbojakli|No|
 |03.02.01|user can edit contact info in their profile|Low|4|NA|No|
-|04.01.01|driver can browse/search for open requests by location|High|9|NA|No|
+|04.01.01|driver can browse/search for open requests by location|High|9|peiyuan1|No|
 |05.01.01|driver can accept a request and accept payment|High|7|NA|No|
 |05.02.01|driver can view active request|Med|4|NA|No|
 
