@@ -5,6 +5,7 @@
 |01.02.01|rider opens and views their current request|Med|2|lijiangn|No|
 |01.04.01|rider is able to cancel a request|Med|2|NA|No|
 |01.06.01|estimate a fair fare for the ride|Med|5|NA|No|
+|01.07.01|rider confirms request completion and pays driver|High|2|NA|No|
 |01.08.01|rider can cancel a ride before driver arrival|Low|2|NA|No|
 |01.10.01|rider can view drivers ratings and profile|Low|2|hgou|No|
 |01.11.01|rider can rate the service thumbs up/down|Low|1|NA|No|
@@ -20,7 +21,6 @@
 |-------------|---------|-----------|-------------|-----------|----------|
 |01.03.01|rider is notified if request is accepted|High|3|NA|No|
 |01.05.01|rider can phone/email the requested driver|Low|6|NA|No|
-|01.07.01|rider confirms request completion and pays driver|High|2|NA|No|
 |03.03.01|retrieve and show contact info from username|Low|3|NA|No|
 |05.03.01|rider notified when request is accepted|Med|3|NA|No|
 |06.01.01|driver can view accepted requests offline|Low|5|NA|No|
