@@ -8,10 +8,10 @@
 |01.07.01|rider confirms request completion and pays driver|High|2|NA|No|
 |01.08.01|rider can cancel a ride before driver arrival|Low|2|NA|No|
 |01.10.01|rider can view drivers ratings and profile|Low|2|hgou|No|
-|01.11.01|rider can rate the service thumbs up/down|Low|1|NA|No|
+|01.11.01|rider can rate the service thumbs up|down|Low|1|NA|No|
 |02.01.01|rider/driver may view request status|Low|2|NA|No|
 |03.01.01|user has a unique profile with contact info|Med|3|kbojakli|No|
-|03.02.01|user can edit contact info in their profile|Low|4|NA|No|
+|03.02.01|user can edit contact info in their profile|Low|4|hgou|No|
 |04.01.01|driver can browse/search for open requests by location|High|9|peiyuan1|No|
 |05.01.01|driver can accept a request and accept payment|High|7|NA|No|
 |05.02.01|driver can view active request|Med|4|NA|No|
