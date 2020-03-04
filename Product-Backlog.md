@@ -38,7 +38,7 @@
 * US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request. So that I can contact them if they are late or there is a change in plans.
 * US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. So that I can know the price of my ride and if warranted offer a tip.
 * US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment. So that I can confirm that I have made it to the destination not the driver.
-* US 01.08.01: As a rider, I want to cancel a ride before the rider picks me up. So that the driver is not inconvenienced by my sudden cancelation.
+* US 01.08.01: As a rider, I want to cancel a ride before the driver picks me up. So that the driver is not inconvenienced by my sudden cancelation.
 * US 1.10.01: As a rider, I want to see the driver's profile and ratings. So that I know who I am getting a ride from and view how reliable they are based on the rating.
 * US 1.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. So that I can warn or encourage other riders of the reliability of the driver.
 ## Status
