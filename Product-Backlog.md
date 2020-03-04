@@ -13,7 +13,7 @@
 |03.01.01|user has a unique profile with contact info|Med|3|kbojakli|No|
 |03.02.01|user can edit contact info in their profile|Low|4|hgou|No|
 |04.01.01|driver can browse/search for open requests by location|High|9|peiyuan1|No|
-|05.01.01|driver can accept a request and accept payment|High|7|NA|No|
+|05.01.01|driver can accept a request and accept payment|High|7|peiyuan1|No|
 |05.02.01|driver can view active request|Med|4|NA|No|
 
 # Done for Part 4
