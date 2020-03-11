@@ -4,7 +4,7 @@
 |01.01.01|rider requests a ride between two locations|High|4| lshang|No|
 |01.02.01|rider opens and views their current request|Med|2|lijiangn|No|
 |01.04.01|rider is able to cancel a request|Med|2|lijiangn|No|
-|01.06.01|estimate a fair fare for the ride|Med|5|lshang|No|
+|01.06.01|estimate a fair fare for the ride|Med|5|lshang|Yes|
 |01.07.01|rider confirms request completion and pays driver|High|2|lijiangn|No|
 |01.08.01|rider can cancel a ride before driver arrival|Low|2|lijiangn|No|
 |01.10.01|rider can view drivers ratings and profile|Low|2|hgou|No|
