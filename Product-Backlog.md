@@ -1,15 +1,15 @@
 # Done For Part 3
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
 |-------------|---------|-----------|-------------|-----------|----------|
-|01.01.01|rider requests a ride between two locations|High|4| lshang|No|
-|01.02.01|rider opens and views their current request|Med|2|lijiangn|No|
-|01.04.01|rider is able to cancel a request|Med|2|lijiangn|No|
+|01.01.01|rider requests a ride between two locations|High|4|lshang|Yes|
+|01.02.01|rider opens and views their current request|Med|2|lijiangn|Yes|
+|01.04.01|rider is able to cancel a request|Med|2|lijiangn|Yes|
 |01.06.01|estimate a fair fare for the ride|Med|5|lshang|Yes|
-|01.07.01|rider confirms request completion and pays driver|High|2|lijiangn|No|
-|01.08.01|rider can cancel a ride before driver arrival|Low|2|lijiangn|No|
+|01.07.01|rider confirms request completion|High|2|lijiangn|Yes|
+|01.08.01|rider can cancel a ride before driver arrival|Low|2|lijiangn|Yes|
 |01.10.01|rider can view drivers ratings and profile|Low|2|hgou|No|
 |01.11.01|rider can rate the service thumbs up/down|Low|1|kbojakli|Yes|
-|02.01.01|rider/driver may view request status|Low|2|lijiangn and peiyuan1|No|
+|02.01.01|rider/driver may view request status|Low|2|lijiangn & peiyuan1|No|
 |03.01.01|user has a unique profile with contact info|Med|3|kbojakli|Yes|
 |03.02.01|user can edit contact info in their profile|Low|4|hgou|No|
 |04.01.01|driver can browse/search for open requests by location|High|9|peiyuan1|No|
@@ -19,15 +19,15 @@
 # Done for Part 4
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
 |-------------|---------|-----------|-------------|-----------|----------|
-|01.03.01|rider is notified if request is accepted|High|3|NA|No|
+|01.03.01|rider is notified if request is accepted|High|3|lijiangn|No|
 |01.05.01|rider can phone/email the requested driver|Low|6|hgou|No|
 |03.03.01|retrieve and show contact info from username|Low|3|hgou|No|
-|05.03.01|rider notified when request is accepted|Med|3|NA|No|
+|05.03.01|rider notified when request is accepted|Med|3|lijiangn|No|
 |06.01.01|driver can view accepted requests offline|Low|5|NA|No|
 |06.02.01|rider can view current requests offline|Low|5|NA|No|
 |07.01.01|rider can specify start and go on geo map|Med|7|NA|No|
 |07.02.01|driver can view start and go on geo map|Med|7|NA|No|
-|08.01.01|rider can generate QR-Bucks for driver|High|4|NA|No|
+|08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|NA|No|
 |08.02.01|driver can scan QR-Bucks for payment|High|4|NA|No|
 
 # Requests
