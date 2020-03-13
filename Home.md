@@ -19,7 +19,7 @@
     <tr>
 </table>
 
-## Project Part 2 Deliverables
+## Project `Part 2` Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T21/InstantCab/wiki/Product-Backlog)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T21/InstantCab/wiki/Glossary-and-Information-Sources)
 * [Work Distribution](https://github.com/CMPUT301W20T21/InstantCab/wiki/Meeting-1)
@@ -27,11 +27,14 @@
 * [User Interface Mockups](https://github.com/CMPUT301W20T21/InstantCab/wiki/User-Interface-Mockups)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T21/InstantCab/wiki/Storyboard-Sequences)
 
-## Project Part 3 Deliverables
+## Project `Part 3` Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T21/InstantCab/wiki/Product-Backlog)
-* Sprint Planning and Reviews
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W20T21/InstantCab/wiki/Sprint-Planning-and-Reviews)
 * [Work Distribution](https://github.com/CMPUT301W20T21/InstantCab/wiki/Meeting-2)
 * [User Interface Mockups](https://github.com/CMPUT301W20T21/InstantCab/wiki/User-Interface-Mockups)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T21/InstantCab/wiki/Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T21/InstantCab/wiki/Object-Oriented-Analysis)
 * [Code Base](https://github.com/CMPUT301W20T21/InstantCab)
+* [Javadoc](https://CMPUT301W20T21.github.io)
+
+## Project `Part 4` Deliverables
