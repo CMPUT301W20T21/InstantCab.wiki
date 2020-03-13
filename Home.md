@@ -1,4 +1,4 @@
-# Welcome to the CMPUT 301 InstantCab wiki!
+# Welcome to the CMPUT 301 `InstantCab` wiki!
 
 ## Team Members
 <table>
@@ -19,6 +19,8 @@
     <tr>
 </table>
 
+***
+
 ## Project `Part 2` Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T21/InstantCab/wiki/Product-Backlog)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T21/InstantCab/wiki/Glossary-and-Information-Sources)
@@ -35,6 +37,18 @@
 * [Storyboard Sequences](https://github.com/CMPUT301W20T21/InstantCab/wiki/Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T21/InstantCab/wiki/Object-Oriented-Analysis)
 * [Code Base](https://github.com/CMPUT301W20T21/InstantCab)
+* [Unit Tests](https://github.com/CMPUT301W20T21/InstantCab/tree/master/InstantCab/app/src/test/java/com/example/instantcab)
+* [Intent Tests](https://github.com/CMPUT301W20T21/InstantCab/tree/master/InstantCab/app/src/androidTest/java/com/example/instantcab)
 * [Javadoc](https://CMPUT301W20T21.github.io)
 
 ## Project `Part 4` Deliverables
+* Product Backlog
+* Sprint Planning and Reviews
+* Work Distribution
+* User Interface Mockups
+* Storyboard Sequences
+* Object-Oriented Analysis
+* Code Base
+* Unit Tests
+* Intent Tests
+* Javadoc
