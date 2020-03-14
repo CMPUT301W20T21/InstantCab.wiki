@@ -7,11 +7,11 @@
 |01.06.01|estimate a fair fare for the ride|Med|5|lshang|Yes|
 |01.07.01|rider confirms request completion|High|2|lijiangn|Yes|
 |01.08.01|rider can cancel a ride before driver arrival|Low|2|lijiangn|Yes|
-|01.10.01|rider can view drivers ratings and profile|Low|2|hgou|No|
+|01.10.01|rider can view drivers ratings and profile|Low|2|hgou|Yes|
 |01.11.01|rider can rate the service thumbs up/down|Low|1|kbojakli|Yes|
 |02.01.01|rider/driver may view request status|Low|2|lijiangn & peiyuan1|No|
 |03.01.01|user has a unique profile with contact info|Med|3|kbojakli|Yes|
-|03.02.01|user can edit contact info in their profile|Low|4|hgou|No|
+|03.02.01|user can edit contact info in their profile|Low|4|hgou|Yes|
 |04.01.01|driver can browse/search for open requests by location|High|9|peiyuan1|No|
 |05.01.01|driver can accept a request and accept payment|High|7|peiyuan1|No|
 |05.02.01|driver can view active request|Med|4|peiyuan1|No|
