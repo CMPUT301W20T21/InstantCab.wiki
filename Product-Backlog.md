@@ -27,8 +27,8 @@
 |06.01.01|driver can view accepted requests offline|Low|5|NA|No|
 |06.02.01|rider can view current requests offline|Low|5|NA|No|
 |07.02.01|driver can view start and go on geo map|Med|7|NA|No|
-|08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|NA|No|
-|08.02.01|driver can scan QR-Bucks for payment|High|4|NA|No|
+|08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|kbojakli|No|
+|08.02.01|driver can scan QR-Bucks for payment|High|4|kbojakli|No|
 
 # Requests
 * US 01.01.01: As a rider, I want to request rides between two locations. So that I can notify where to be picked up and dropped off.
