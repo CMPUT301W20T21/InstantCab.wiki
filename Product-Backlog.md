@@ -24,7 +24,7 @@
 |01.05.01|rider can phone/email the requested driver|Low|6|hgou|No|
 |03.03.01|retrieve and show contact info from username|Low|3|NA|No|
 |05.03.01|rider notified when request is accepted|Med|3|lijiangn|No|
-|06.01.01|driver can view accepted requests offline|Low|5|NA|No|
+|06.01.01|driver can view accepted requests offline|Low|5|lshang|No|
 |06.02.01|rider can view current requests offline|Low|5|lshang|No|
 |07.02.01|driver can view start and go on geo map|Med|7|NA|No|
 |08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|kbojakli|No|
