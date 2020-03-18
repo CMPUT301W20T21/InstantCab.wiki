@@ -16,6 +16,7 @@
 |05.01.01|driver can accept a request and accept payment|High|7|peiyuan1|No|
 |05.02.01|driver can view active request|Med|4|peiyuan1|No|
 |07.01.01|rider can specify start and go on geo map|Med|7|lshang|Yes|
+|09.01.01|There is a Login/SignUp page initially|High|4|kbojakli|Yes|
 
 # Done for `Part 4`
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
@@ -29,6 +30,7 @@
 |07.02.01|driver can view start and go on geo map|Med|7|NA|No|
 |08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|kbojakli|No|
 |08.02.01|driver can scan QR-Bucks for payment|High|4|kbojakli|No|
+|09.02.01|There is a Check and Flag system for SignUp|Low|3|kbojakli|No|
 
 # Requests
 * US 01.01.01: As a rider, I want to request rides between two locations. So that I can notify where to be picked up and dropped off.
