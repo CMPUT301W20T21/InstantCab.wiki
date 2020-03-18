@@ -1,6 +1,6 @@
-# Done For Part 3
+# Done For `Part 3`
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
-|-------------|---------|-----------|-------------|-----------|----------|
+|:-----------:|---------|:---------:|:-----------:|:---------:|:--------:|
 |01.01.01|rider requests a ride between two locations|High|4|lshang|Yes|
 |01.02.01|rider opens and views their current request|Med|2|lijiangn|Yes|
 |01.04.01|rider is able to cancel a request|Med|2|lijiangn|Yes|
@@ -17,9 +17,9 @@
 |05.02.01|driver can view active request|Med|4|peiyuan1|No|
 |07.01.01|rider can specify start and go on geo map|Med|7|lshang|Yes|
 
-# Done for Part 4
+# Done for `Part 4`
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
-|-------------|---------|-----------|-------------|-----------|----------|
+|:-----------:|---------|:---------:|:-----------:|:---------:|:--------:|
 |01.03.01|rider is notified if request is accepted|High|3|lijiangn|No|
 |01.05.01|rider can phone/email the requested driver|Low|6|hgou|No|
 |03.03.01|retrieve and show contact info from username|Low|3|NA|No|
