@@ -39,8 +39,8 @@
 * US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. So that I can know the price of my ride and if warranted offer a tip.
 * US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment. So that I can confirm that I have made it to the destination not the driver.
 * US 01.08.01: As a rider, I want to cancel a ride before the driver picks me up. So that the driver is not inconvenienced by my sudden cancelation.
-* US 1.10.01: As a rider, I want to see the driver's profile and ratings. So that I know who I am getting a ride from and view how reliable they are based on the rating.
-* US 1.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. So that I can warn or encourage other riders of the reliability of the driver.
+* US 01.10.01: As a rider, I want to see the driver's profile and ratings. So that I know who I am getting a ride from and view how reliable they are based on the rating.
+* US 01.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. So that I can warn or encourage other riders of the reliability of the driver.
 ## Status
 * US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in. So that I can view the status of the request and view the drivers profile.
 # User Profile
@@ -53,7 +53,7 @@
 * US 05.01.01: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. So that I may know the payment offered and the person requesting before I offer my services.
 * US 05.02.01: As a driver, I want to view the current active request. So that I can be reminded of the requests that I have accepted and/or get in contact with the rider of the active requests.
 * US 05.03.01: As a driver, I want to be notified if my ride offer was accepted. So that I can find my way to their pick up location as soon as possible.
-## Offline Behavior
+## Offline Behaviour
 * US 06.01.01: As a driver, I want to see requests that I already accepted while offline. So that if for some reason I loose network connectivity I can still view my requests and try my nest to finish them.
 * US 06.02.01: As a rider, I want to see the current request, even if I am offline. So that, if I loose network connectivity I can still view the pick up and drop off location of my requests.
 ## Location
