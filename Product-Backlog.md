@@ -23,11 +23,11 @@
 |:-----------:|---------|:---------:|:-----------:|:---------:|:--------:|
 |01.03.01|rider is notified if request is accepted|High|3|lijiangn|No|
 |01.05.01|rider can phone/email the requested driver|Low|6|hgou|No|
-|03.03.01|retrieve and show contact info from rider's/driver's username|Low|3|lijiangn & peiyuan1|No|
+|03.03.01|retrieve and show contact info from rider's/driver's username on the request page|Low|3|lijiangn & peiyuan1|No|
 |05.03.01|rider notified when request is accepted|Med|3|lijiangn|No|
 |06.01.01|driver can view accepted requests offline|Low|5|lshang|No|
 |06.02.01|rider can view current requests offline|Low|5|lshang|No|
-|07.02.01|driver can view start and go on geo map|Med|7|NA|No|
+|07.02.01|driver can view start and go on geo map|Med|7|peiyuan1|No|
 |08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|kbojakli|No|
 |08.02.01|driver can scan QR-Bucks for payment|High|4|kbojakli|No|
 |09.02.01|There is a Check and Flag system for SignUp|Low|3|kbojakli|No|
