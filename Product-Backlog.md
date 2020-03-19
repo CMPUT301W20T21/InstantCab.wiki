@@ -16,6 +16,7 @@
 |05.01.01|driver can accept a request and accept payment|High|7|peiyuan1|No|
 |05.02.01|driver can view active request|Med|4|peiyuan1|No|
 |07.01.01|rider can specify start and go on geo map|Med|7|lshang|Yes|
+|08.03.01|rider can tip the driver after arrival|Low|1|lijiangn|Yes|
 |09.01.01|There is a Login/SignUp page initially|High|4|kbojakli|Yes|
 
 # Done for `Part 4`
@@ -23,8 +24,9 @@
 |:-----------:|---------|:---------:|:-----------:|:---------:|:--------:|
 |01.03.01|rider is notified if request is accepted|High|3|lijiangn|No|
 |01.05.01|rider can phone/email the requested driver|Low|6|hgou|No|
-|03.03.01|retrieve and show contact info from rider's/driver's username on the request page|Low|3|lijiangn & peiyuan1|No|
-|05.03.01|rider notified when request is accepted|Med|3|lijiangn|No|
+|02.02.01|rider can see the driver's name if request is accepted|Med|2|lijiangn|No|
+|03.03.01|retrieve and show contact info from username of rider/driver on the request page|Low|3|lijiangn & peiyuan1|No|
+|05.03.01|driver is notified when request is confirmed|Med|3|peiyuan1|No|
 |06.01.01|driver can view accepted requests offline|Low|5|lshang|No|
 |06.02.01|rider can view current requests offline|Low|5|lshang|No|
 |07.02.01|driver can view start and go on geo map|Med|7|peiyuan1|No|
@@ -45,6 +47,7 @@
 * US 01.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. So that I can warn or encourage other riders of the reliability of the driver.
 ## Status
 * US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in. So that I can view the status of the request and view the drivers profile.
+* US 02.02.01: As a rider, I want to see the driver's name showing on the request page. So that I can click on it and view the contact information of the driver. 
 # User Profile
 * US 03.01.01: As a user, I want a profile with a unique username and my contact information. So that some user can get into contact with me if need be.
 * US 03.02.01: As a user, I want to edit the contact information in my profile. So that the app may remain in the know if I have changed my current user information.
@@ -62,6 +65,6 @@
 * US 07.01.01: As a rider, I want to specify a start and end geo locations on a map for a request. So that I can still confirm locations without the knowledge of specific addresses.
 * US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request. So that I can view the locations of the request from the viewpoint of a map rather than relying on prior knowledge.
 ## Payment
-* US 08.01.01: As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. So that I may pay my driver the agreed upon amount without the need for cash.
-* US 08.02.01: As a driver I want to scan my rider's QR-Bucks to get paid! So that I can get paid for my services.
-
+* US 08.01.01: As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. So that I may pay my driver the agreed upon amount without the need for cash.
+* US 08.02.01: As a driver, I want to scan my rider's QR-Bucks to get paid! So that I can get paid for my services.
+* US 08.03.01: As a rider, I want to tip the driver some money.
