@@ -9,12 +9,12 @@
 |01.08.01|rider can cancel a ride before driver arrival|Low|2|lijiangn|Yes|
 |01.10.01|rider can view drivers ratings and profile|Low|2|hgou|Yes|
 |01.11.01|rider can rate the service thumbs up/down|Low|1|kbojakli|No|
-|02.01.01|rider/driver may view request status|Low|2|lijiangn & peiyuan1|No|
+|02.01.01|rider/driver may view request status|Low|2|lijiangn & peiyuan1|Yes|
 |03.01.01|user has a unique profile with contact info|Med|3|kbojakli|Yes|
 |03.02.01|user can edit contact info in their profile|Low|4|hgou|Yes|
-|04.01.01|driver can browse/search for open requests by location|High|9|peiyuan1|No|
-|05.01.01|driver can accept a request and accept payment|High|7|peiyuan1|No|
-|05.02.01|driver can view active request|Med|4|peiyuan1|No|
+|04.01.01|driver can browse/search for open requests by location|High|9|peiyuan1|Yes|
+|05.01.01|driver can accept a request and accept payment|High|7|peiyuan1|Yes|
+|05.02.01|driver can view active request|Med|4|peiyuan1|Yes|
 |07.01.01|rider can specify start and go on geo map|Med|7|lshang|Yes|
 |08.03.01|rider can tip the driver after arrival|Low|1|lijiangn|Yes|
 |09.01.01|There is a Login/SignUp page initially|High|4|kbojakli|Yes|
