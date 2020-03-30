@@ -8,7 +8,7 @@
 |01.07.01|rider confirms request completion|High|2|lijiangn|Yes|
 |01.08.01|rider can cancel a ride before driver arrival|Low|2|lijiangn|Yes|
 |01.10.01|rider can view drivers ratings and profile|Low|2|hgou|Yes|
-|01.11.01|rider can rate the service thumbs up/down|Low|1|kbojakli|No|
+|01.11.01|rider can rate the service thumbs up/down|Low|1|kbojakli|Yes|
 |02.01.01|rider/driver may view request status|Low|2|lijiangn & peiyuan1|Yes|
 |03.01.01|user has a unique profile with contact info|Med|3|kbojakli|Yes|
 |03.02.01|user can edit contact info in their profile|Low|4|hgou|Yes|
@@ -22,17 +22,18 @@
 # Done for `Part 4`
 |_UserStoryID_|_Summary_|_RiskLevel_|_StoryPoints_|_ClaimedBy_|_Finished_|
 |:-----------:|---------|:---------:|:-----------:|:---------:|:--------:|
-|01.03.01|rider is notified if request is accepted|High|3|lijiangn|No|
-|01.05.01|rider can phone/email the requested driver|Low|6|hgou|No|
-|02.02.01|rider can see the driver's name if request is accepted|Med|2|lijiangn|No|
+|01.03.01|rider is notified if request is accepted|High|3|lijiangn|Yes|
+|01.05.01|rider can phone/email the requested driver|Low|6|hgou|Yes|
+|02.02.01|rider can see the driver's name if request is accepted|Med|2|lijiangn|Yes|
 |03.03.01|retrieve and show contact info from username of rider/driver on the request page|Low|3|lijiangn & peiyuan1|No|
-|05.03.01|driver is notified when request is confirmed|Med|3|peiyuan1|No|
+|05.03.01|driver is notified when request is confirmed|Med|3|peiyuan1|Yes|
 |06.01.01|driver can view accepted requests offline|Low|5|lshang|No|
-|06.02.01|rider can view current requests offline|Low|5|lshang|No|
+|06.02.01|rider can view current requests offline|Low|5|lshang|Yes|
 |07.02.01|driver can view start and go on geo map|Med|7|peiyuan1|No|
-|08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|kbojakli|No|
-|08.02.01|driver can scan QR-Bucks for payment|High|4|kbojakli|No|
-|09.02.01|There is a Check and Flag system for SignUp|Low|3|kbojakli|No|
+|08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|kbojakli|Yes|
+|08.02.01|driver can scan QR-Bucks for payment|High|4|kbojakli|Yes|
+|08.03.01|driver has a e-wallet to keep track of payments|Low|3|No|
+|09.02.01|There is a Check and Flag system for SignUp|Low|3|kbojakli|Yes|
 
 # Requests
 * US 01.01.01: As a rider, I want to request rides between two locations. So that I can notify where to be picked up and dropped off.
