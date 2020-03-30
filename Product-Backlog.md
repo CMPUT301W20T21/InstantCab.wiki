@@ -32,7 +32,7 @@
 |07.02.01|driver can view start and go on geo map|Med|7|peiyuan1|No|
 |08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|kbojakli|Yes|
 |08.02.01|driver can scan QR-Bucks for payment|High|4|kbojakli|Yes|
-|08.03.01|driver has a e-wallet to keep track of payments|Low|3||No|
+|08.03.01|driver has a e-wallet to keep track of payments|Low|3|kbojakli|No|
 |09.02.01|There is a Check and Flag system for SignUp|Low|3|kbojakli|Yes|
 
 # Requests
