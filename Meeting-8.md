@@ -1,0 +1,1 @@
+Preparing for the demo coming up tomorrow evening. Assigning tasks to everyone. 
