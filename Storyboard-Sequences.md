@@ -3,3 +3,6 @@
 
 # Part 3
 ![storyboard_sequence_v2](https://user-images.githubusercontent.com/42879014/76603955-7ad6dc80-64d3-11ea-9ffa-0cc28941c356.png)
+
+# Part 4
+![storyboard_sequence_v2](https://user-images.githubusercontent.com/42879014/76603955-7ad6dc80-64d3-11ea-9ffa-0cc28941c356.png)
