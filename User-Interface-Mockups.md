@@ -4,3 +4,6 @@ You can access the interactive app mockup from [here](https://marvelapp.com/a7ah
 
 # Part 3
 ![mockups_v2](https://user-images.githubusercontent.com/42879014/76603819-43683000-64d3-11ea-829c-1ea05cef592b.png)
+
+# Part 4
+![mockups_v2](https://user-images.githubusercontent.com/42879014/76603819-43683000-64d3-11ea-829c-1ea05cef592b.png)
