@@ -27,7 +27,7 @@
 |02.02.01|rider can see the driver's name if request is accepted|Med|2|lijiangn|Yes|
 |03.03.01|retrieve and show contact info from username of rider/driver on the request page|Low|3|lijiangn & peiyuan1|No|
 |05.03.01|driver is notified when request is confirmed|Med|3|peiyuan1|Yes|
-|06.01.01|driver can view accepted requests offline|Low|5|lshang|No|
+|06.01.01|driver can view accepted requests offline|Low|5|lshang|Yes|
 |06.02.01|rider can view current requests offline|Low|5|lshang|Yes|
 |07.02.01|driver can view start and go on geo map|Med|7|peiyuan1|No|
 |08.01.01|rider can generate QR-Bucks for driver and pays driver|High|4|kbojakli|Yes|
